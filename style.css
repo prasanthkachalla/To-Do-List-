@@ -1,0 +1,57 @@
+.bgcolor {
+    background-color: rgb(153, 134, 94);
+}
+
+.to-do-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-heading {
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 100px;
+}
+
+.taskinput {
+    background-color: blanchedalmond;
+    border: 1px solid #ccc;
+    padding: 6px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.add-btn {
+    background-color: aqua;
+    width: 70px;
+    border: none;
+    padding: 6px;
+    border-radius: 5px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background-color: rgb(0, 200, 200);
+}
+
+.list {
+    list-style: none;
+    width: 250px;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.list li {
+    background-color: rgb(210, 215, 194);
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.list li:hover {
+    background-color: rgb(180, 185, 165);
+}
